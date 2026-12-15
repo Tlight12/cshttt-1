@@ -3,16 +3,15 @@
         "lr"
     ],
     "data_names": [
-        "pima"
+       "gaussian", "german"
     ],
     "methods": [
-        "shap",
-        "lime"
+        "shap", "lime"
     ],
     "metrics": [
-        "PGI"
+        "RIS", "ROS"
     ],
-    "n_test_samples": 100,
+    "n_test_samples": 1000,
     "explainers": {
         "control": {
             "seed": 0
@@ -21,7 +20,7 @@
             "absolute_value": false
         },
         "ig": {
-            "method": "gausslegendre",
+            "method": "gausslegendre", 
             "multiply_by_inputs": false
         },
         "itg": {},
@@ -71,7 +70,7 @@
         "epochs": 100,
         "learning_rate": 0.001,
         "scaler": "minmax",
-        "seed": 0,
+        "seed": 0, 
         "warmup": 5,
         "adult": {
             "batch_size": 256,
